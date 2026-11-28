@@ -1,6 +1,6 @@
 > [!WARNING]
 > **本项目已停止维护，不再接收任何更新。**
-> 后续更新与维护已迁移至通用架构程序工具组 **OmniBox**：<https://github.com/Flotiarenor/OmniBox>
+> 后续更新与维护已迁移至格子铺 **cubby**：<https://github.com/Flotiarenor/cubby>
 > 本仓库仅作为历史归档保留，请前往新仓库获取最新版本。
 
 # JM Viewer - 本子管理器与查看器（已停止维护 / ARCHIVED）
